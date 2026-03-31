@@ -1,0 +1,614 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bs-body-font-family: "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+  --primary-indigo: #6366f1;
+  --primary-hover: #4f46e5;
+  --bg-slate-50: #f8fafc;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --accent-teal: #14b8a6;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  font-size: 16px;
+  color: #fff;
+  padding-top: 82px;
+}
+
+/* --- 02 HEADINGS & TEXT --- */
+h1 {
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.h6 {
+  color: #f0ede8;
+}
+
+.date {
+  color: #7a7775;
+}
+
+p {
+  color: #6b6866;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+strong {
+  font-weight: 600;
+}
+
+.text-custom {
+  color: #c8f04d;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.location,
+.fs-custom {
+  font-size: 12px;
+}
+
+.avail {
+  letter-spacing: 1px;
+  font-size: 12px;
+}
+
+.short-descript {
+  font-size: 16px;
+}
+
+.who,
+.techstack {
+  letter-spacing: 2px;
+  margin-top: 0 !important;
+}
+
+.techstack {
+  letter-spacing: 1px;
+}
+
+.monospace {
+  font-family: "Fira Code", monospace;
+}
+
+.ls-1 {
+  letter-spacing: 1.5px;
+  color: #6b6866 !important;
+}
+
+/* --- 03 NAVIGATION --- */
+.navbar {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+.navbar-nav .nav-link {
+  display: inline-block !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  margin: 0 15px !important;
+}
+
+/* Base Lime Link Style */
+
+.navbar .nav-link.text-custom:first-child {
+  font-weight: 700 !important;
+}
+.navbar-dark .nav-link.text-custom {
+  color: #c8f04d;
+}
+
+.navbar-dark .nav-link.text-custom:hover {
+  color: #a5d63a;
+}
+
+/* ACTIVE STATE - Changed to Lime */
+.navbar-nav .nav-link.active {
+  color: #c8f04d !important;
+  border-bottom: 1px solid #c8f04d;
+}
+
+.navbar-nav .nav-link:hover:not(.active) {
+  color: #c8f04d;
+
+  transition: 0.3s ease;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(200, 240, 77, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler {
+  border-color: #c8f04d !important;
+}
+
+@media (max-width: 767px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #1e1e1e;
+    padding: 20px;
+  }
+
+  / .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* --- 04 BUTTONS --- */
+.btn-email {
+  background-color: #c8f04d;
+  color: #0d0d0d;
+  font-size: 14px;
+  font-weight: 550;
+  border: none;
+}
+
+.btn-email:hover {
+  background-color: #0d0d0d;
+  color: #c8f04d;
+  border: 1px solid #c8f04d;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-view {
+  background-color: #111111;
+  color: #c8f04d;
+  font-size: 10px;
+  font-weight: 400;
+  border: 1px solid #c8f04d;
+}
+
+.btn-view:hover {
+  background-color: #353535;
+  font-weight: 400;
+  border: 1px solid #c8f04d;
+}
+
+.btn-outline-secondary {
+  color: #f0ede8;
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: 0px;
+}
+
+.btn-outline-secondary:hover {
+  border: 1px solid #f0ede8;
+  background-color: #0d0d0d;
+}
+
+/* --- 05 SECTIONS & LAYOUT --- */
+.bg {
+  background-color: #0a0a0a;
+  color: #f0ede8;
+}
+.bg-c {
+  background-color: #111111;
+}
+.bg-light-dark {
+  background-color: #0d0d0d;
+}
+.border-b {
+  border-bottom: 1px solid #1e1e1e;
+}
+
+#home {
+  scroll-margin-top: 120px;
+  min-height: 90vh;
+  padding-top: 70px;
+}
+
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+.container.custom {
+  max-width: 746px;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.container-about {
+  max-width: 72rem;
+}
+
+/* --- 06 COMPONENTS (Cards & Badges) --- */
+.theme {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Project Cards */
+.project-card {
+  background: #111111;
+  border: 1px solid #1e1e1e;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: 520px;
+}
+
+.project-img-container {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #f1f5f9;
+}
+
+.project-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: 500px;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: #c8f04d;
+}
+
+.project-card:hover .project-img-container img {
+  transform: scale(1.05);
+}
+
+.project-content {
+  padding: 1.5rem;
+}
+.project-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #f0ede8;
+}
+.project-tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #c8f04d;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.project-role {
+  font-size: 10px;
+  margin-bottom: 0.5rem;
+}
+.project-description {
+  font-size: 11px;
+}
+.p-tech-stack {
+  font-size: 9px;
+  margin-bottom: 1px;
+}
+.project-link {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s;
+}
+.project-link:hover {
+  color: #c8f04d;
+}
+
+/* Tech Stack & Badges */
+.container.tech-stack {
+  max-width: 512px;
+  background-color: #111111;
+}
+.tech-stack-1 {
+  background-color: #111111;
+  border: 1px solid #1e1e1e;
+}
+.tech-stack-2 {
+  background-color: #111111;
+  border: 1px solid #1e1e1e;
+  font-size: 10px;
+}
+
+.tech-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #111111;
+  border: 1px solid #1e1e1e;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #f0ede8;
+  transition: all 0.3s ease;
+}
+
+.tech-badge:hover {
+  background-color: #161616;
+  border-color: #c8f04d;
+  transform: translateY(-3px);
+}
+
+.tech-badge ion-icon {
+  font-size: 1.3rem;
+}
+
+/* Certifications */
+.cert-card {
+  background: #111111;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+
+.cert-card:hover {
+  border-color: var(--primary-indigo);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.cert-icon-box {
+  width: 60px;
+  height: 60px;
+  background-color: #f5f3ff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cert-icon-box i {
+  font-style: normal;
+  font-size: 4rem;
+}
+.cert-verify-link {
+  font-size: 11px;
+  text-decoration: none;
+  color: var(--primary-indigo);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.cert-verify-link:hover {
+  text-decoration: underline;
+}
+
+/* --- 07 CONTACT & SOCIAL --- */
+.social-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 12px 24px;
+  background-color: var(--white);
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 14px;
+}
+
+.social-card i {
+  font-size: 1.2rem;
+  color: var(--primary-indigo);
+}
+.social-card:hover {
+  background-color: var(--primary-indigo);
+  color: white !important;
+  border-color: var(--primary-indigo);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+}
+
+.social-card:hover i {
+  color: white;
+}
+
+.contact-card {
+  background-color: #161616;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.contact-card:hover {
+  background-color: #1c1c1c;
+  border-color: #a3cf3c;
+  transform: translateY(-3px);
+}
+
+.contact-icon-box {
+  background-color: #1a1b15;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid #a3cf3c;
+  color: #a3cf3c;
+  font-size: 1.2rem;
+}
+
+.contact-details {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-all;
+  min-width: 0;
+}
+
+.contact-details .extra-small {
+  font-size: 0.65rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 2px;
+}
+.contact-details span:last-child {
+  font-size: 0.95rem;
+}
+
+.contact-details span {
+  word-break: break-all;
+  font-size: clamp(10px, 2vw, 14px);
+}
+/* --- 08 UTILITIES & ANIMATIONS --- */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.pulse {
+  animation: pulse 1.5s infinite;
+}
+
+footer p,
+footer ul {
+  font-size: 11px !important;
+}
+
+/* Brand Icon Colors */
+.html-color {
+  color: #e34f26;
+}
+.css-color {
+  color: #1572b6;
+}
+.js-color {
+  color: #f7df1e;
+}
+.react-color {
+  color: #61dafb;
+}
+.tailwind-color {
+  color: #38bdf8;
+}
+.python-color {
+  color: #3776ab;
+}
+.php-color {
+  color: #777bb3;
+}
+.laravel-color {
+  color: #ff2d20;
+}
+.csharp-color {
+  color: #512bd4;
+}
+.mysql-color {
+  color: #4479a1;
+}
+.sqlite-color {
+  color: #003b57;
+}
+.git-color {
+  color: #f05032;
+}
+.vite-color {
+  color: #646cff;
+}
+.vscode-color {
+  color: #007acc;
+}
+.figma-color {
+  color: #f24e1e;
+}
+.canva-color {
+  color: #00c4cc;
+}
+.white-color {
+  color: #ffffff;
+}
+
+.modal-custom {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1050;
+  background-color: rgba(0, 0, 0, 0.7);
+
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-custom.show {
+  display: flex !important;
+}
+
+.modal-custom .modal-dialog {
+  margin: 0;
+  width: 100%;
+  max-width: 600px;
+}
+
+@media (min-width: 992px) {
+  .modal-dialog {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+.modal-body {
+  padding: 2rem;
+}
+
+.navbar-nav .nav-link.active {
+  color: #c8f04d !important;
+}
+/* --- FOOTER & COLORS UPDATES (Match MAC Style) --- */
+
+.text-secondary {
+  color: #6c757d !important;
+  transition: color 0.3s ease;
+}
+
+.hover-custom:hover {
+  color: #c8f04d !important;
+}
+
+.text-custom {
+  color: #c8f04d !important;
+}
+
+.monospace {
+  font-family: "Fira Code", monospace; /* Or your preferred mono font */
+}

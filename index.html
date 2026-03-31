@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aaron Gabriel POGI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg">
+    <header class="fixed-top border-b">
+      <nav
+        class="navbar navbar-expand-md navbar-dark bg px-1 py-3 py-md-4 px-md-4 text-uppercase"
+      >
+        <div class="container-fluid px-md-3 no-padding">
+          <a class="nav-link active navbar-dark text-custom" href="#">AG</a>
+
+          <button class="navbar-toggler" type="button" id="menuBtn">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav mx-auto mb-2 mb-md-0 gap-3">
+              <li class="nav-item">
+                <a href="#home" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about" class="nav-link">About</a>
+              </li>
+              <li class="nav-item">
+                <a href="#certifications" class="nav-link">Certifications</a>
+              </li>
+              <li class="nav-item">
+                <a href="#projects" class="nav-link">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HOME SECTION -->
+      <section id="home" class="item-center border-b">
+        <div class="px-4 m-5 text-center">
+          <div class="d-inline-flex align-items-center gap-2">
+            <span
+              class="d-inline-block rounded-circle pulse"
+              style="width: 0.5rem; height: 0.5rem; background-color: #c8f04d"
+            ></span>
+
+            <span class="avail text-custom text-uppercase"
+              >Available for opportunities</span
+            >
+          </div>
+          <h1 class="display-1 text-uppercase">Aaron Gabriel</h1>
+          <div class="mb-3">
+            <ion-icon
+              name="location-outline"
+              class="text-custom align-middle"
+            ></ion-icon>
+            <span class="ms-1 location">Malolos, Bulacan Philippines</span>
+          </div>
+          <div class="col-lg-6 mx-auto">
+            <p class="short-descript lead mb-4">
+              An aspiring <strong class="text-custom">Web Developer</strong> —
+              crafting responsive, accessible websites with
+              <strong class="text-white"
+                >HTML, CSS, Bootstrap, and JavaScript</strong
+              >. Dedicated to
+              <strong class="text-white">rapid growth</strong> through hands-on
+              projects.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a
+                href="mailto:aarongabriel321@gmail.com"
+                class="btn btn-email btn-primary btn-lg px-3"
+                target="_blank"
+              >
+                <ion-icon
+                  name="mail-outline"
+                  class="me-2 fs-6 align-middle"
+                ></ion-icon>
+                Send Email
+              </a>
+
+              <a
+                href="https://github.com/aaronnn2k"
+                class="btn btn-outline-secondary btn-lg px-3"
+                target="_blank"
+              >
+                <ion-icon
+                  style="font-size: 1rem"
+                  name="logo-github"
+                  class="me-2 fs-6 align-middle"
+                ></ion-icon>
+                Github
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- about section -->
+
+      <section id="about" class="border-b">
+        <div class="container container-about mx-auto col-xxl-10 py-4">
+          <div
+            class="row flex-lg-row-reverse justify-content-center align-items-center gx-lg-5 py-3 py-lg-5"
+          >
+            <div class="col-10 col-sm-8 col-lg-6 text-center mb-4 mb-lg-0">
+              <img
+                src="me.jpg"
+                class="d-block mx-auto img-fluid rounded shadow-lg"
+                alt="Aaron Gabriel"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-6 pe-lg-5 px-5">
+              <p
+                class="text-uppercase fs-custom text-custom who m-2 mt-lg-0 mb-2"
+              >
+                who i am
+              </p>
+              <h1 class="display-6 fw-bold lh-1 mb-3 text-light">About Me</h1>
+              <p class="lead fs-6">
+                Hi! I’m <strong class="text-white">Aaron Gabriel</strong>, a
+                3rd-year
+                <strong class="text-white">BS Information Technology</strong>
+                student and aspiring Web Developer dedicated to crafting
+                performant, accessible digital experiences. My focus lies at the
+                intersection of design and logic, where I transform complex
+                ideas into polished, maintainable code.
+              </p>
+              <p class="lead fs-6">
+                I specialize in building responsive interfaces with HTML, CSS,
+                and Bootstrap, while consistently expanding my JavaScript
+                toolkit to engineer dynamic, data-driven applications.
+              </p>
+
+              <div
+                class="container tech-stack-1 rounded p-3 fs-custom border-b"
+              >
+                <p class="techstack text-uppercase mb-2 text-custom">
+                  tech stack
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                  <span class="rounded px-3 py-2 tech-stack-2"
+                    ><ion-icon
+                      name="logo-html5"
+                      class="me-2 fs-6 align-middle html-color"
+                    ></ion-icon
+                    >HTML</span
+                  >
+                  <span class="rounded px-3 py-2 tech-stack-2"
+                    ><ion-icon
+                      name="logo-css3"
+                      class="me-2 fs-6 align-middle css-color"
+                    ></ion-icon
+                    >CSS</span
+                  >
+                  <span class="rounded px-3 py-2 tech-stack-2"
+                    ><ion-icon
+                      name="logo-javascript"
+                      class="me-2 fs-6 align-middle js-color"
+                    ></ion-icon
+                    >JavaScript</span
+                  >
+                  <a
+                    href="#"
+                    id="openModal"
+                    class="btn btn-view px-3 py-2 rounded"
+                  >
+                    View More...
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- projects section -->
+
+      <section id="projects" class="py-3 border-b">
+        <div class="container col-xxl-8 p-5">
+          <p class="text-uppercase fs-custom text-custom who mt-lg-0 mb-2">
+            my work
+          </p>
+          <h2 class="display-6 fw-bold lh-1 mb-4 text-light">Projects</h2>
+
+          <div class="row g-4">
+            <!-- project 1 -->
+            <div class="col-md-6">
+              <div class="project-card">
+                <div class="project-img-container">
+                  <img
+                    src="camp-tapat.jpg"
+                    alt="Camp Tapat Coffee Shop Kiosk"
+                  />
+                </div>
+                <div class="project-content">
+                  <span class="project-tag">School Project</span>
+                  <h3 class="project-title">
+                    Camp Tapat Coffee Shop Kiosk (POS)
+                  </h3>
+
+                  <p class="project-role">
+                    <strong>Role:</strong> Developer — handled front‑end design,
+                    database integration, and system documentation.
+                  </p>
+                  <p class="project-description mb-3">
+                    A point-of-sale kiosk system designed for
+                    <strong>Camp Tapat Coffee Shop</strong>. The kiosk
+                    streamlines ordering, payment, and inventory management,
+                    providing staff with an efficient workflow and customers
+                    with faster service.
+                  </p>
+
+                  <div class="d-flex flex-wrap gap-2 mb-2 p-tech-stack">
+                    <span class="tech-stack-2 px-2 py-1">C#</span>
+                    <span class="tech-stack-2 px-2 py-1">.NET Core</span>
+                    <span class="tech-stack-2 px-2 py-1">SQL Server</span>
+                    <span class="tech-stack-2 px-2 py-1">WinForms </span>
+                  </div>
+                  <a
+                    href="#"
+                    class="btn btn-view btn-sm disabled"
+                    tabindex="-1"
+                    aria-disabled="true"
+                    >No live link</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Project  2 -->
+            <div class="col-md-6">
+              <div class="project-card">
+                <div class="project-img-container">
+                  <img src="studyspaces.png" alt="StudySpaces Library System" />
+                </div>
+                <div class="project-content">
+                  <span class="project-tag">School Project</span>
+                  <h3 class="project-title">
+                    StudySpaces — Library Management System
+                  </h3>
+
+                  <p class="project-role">
+                    <strong>Role:</strong>— designed the GUI layout and
+                    implemented the reservation and space-tracking logic.
+                  </p>
+
+                  <p class="project-description mb-3">
+                    A <strong>Java desktop application</strong> featuring a
+                    drag-and-drop GUI to manage and reserve library study spaces
+                    in real-time.
+                  </p>
+
+                  <div class="d-flex flex-wrap gap-2 mb-2 p-tech-stack">
+                    <span class="tech-stack-2 px-2 py-1">Java</span>
+                    <span class="tech-stack-2 px-2 py-1">NetBeans GUI</span>
+                    <span class="tech-stack-2 px-2 py-1"
+                      >Object-Oriented Programming</span
+                    >
+                  </div>
+                  <a
+                    href=""
+                    class="btn btn-view btn-sm disabled"
+                    target="_blank"
+                    >No live link</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- certifications section -->
+      <section id="certifications" class="py-5 bg-stack-dark border-b">
+        <div class="container py-5">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5 pe-lg-5 text-center text-lg-start">
+              <p class="text-uppercase fs-custom text-custom who mt-lg-0 mb-2">
+                credentials
+              </p>
+              <h2 class="display-4 text-white fw-bold mb-4">
+                Certifications &amp; Training
+              </h2>
+            </div>
+            <div class="col-lg-7 border-c rounded bg-c">
+              <div class="credential-card rounded-5 p-4 p-md-5 shadow-lg h-100">
+                <h4 class="h5 fw-bold text-white mb-2">
+                  SD, MM, PP, FI, CO Modules of SAP S/4HANA using Global Bike
+                </h4>
+
+                <p class="small text-white-50 mb-2 monospace">
+                  <span class="text-custom">STI College, Philippines</span>
+                </p>
+
+                <p class="small text-white-50 mb-3 monospace">
+                  <ion-icon
+                    name="calendar-clear-outline"
+                    class="me-1 align-middle text-custom"
+                  ></ion-icon>
+                  January 20, 2025 — June 7, 2025
+                </p>
+
+                <p class="small text-white-50 mb-3 monospace">
+                  Certificate of Participation • SAP University Alliances • ERP
+                  Training
+                </p>
+
+                <p class="small text-white-50 monospace">
+                  Modules: SD (Sales & Distribution), MM (Materials Mgmt), PP
+                  (Production Planning), FI (Financial Accounting), CO
+                  (Controlling)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact section -->
+      <section id="contact" class="py-5 text-light border-b">
+        <div class="container bg-c col-xxl-6 p-5 rounded">
+          <p class="text-uppercase fs-custom text-custom who">get in touch</p>
+          <h2 class="display-6 fw-bold lh-1 mb-4 text-light">Contact Me</h2>
+
+          <p class="mb-1 text-white-50">
+            I'm currently open to new opportunities. Whether you have a
+            question, a project in mind, or just want to say hi — my inbox is
+            always open!
+          </p>
+
+          <div class="container pt-3">
+            <div
+              class="row row-cols-1 row-cols-md-2 g-3 justify-content-center"
+            >
+              <div class="col">
+                <a
+                  href="mailto:aarongabriel321@gmail.com"
+                  class="contact-card d-flex align-items-center p-3 rounded-4 text-decoration-none"
+                >
+                  <div
+                    class="contact-icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                  >
+                    <ion-icon name="mail-outline"></ion-icon>
+                  </div>
+                  <div class="contact-details">
+                    <span
+                      class="d-block text-uppercase text-white-50 monospace extra-small"
+                      >Email</span
+                    >
+                    <span class="d-block text-white fw-bold"
+                      >aarongabriel321@gmail.com</span
+                    >
+                  </div>
+                </a>
+              </div>
+
+              <div class="col">
+                <a
+                  href="https://github.com/aaronnn2k"
+                  target="_blank"
+                  class="contact-card d-flex align-items-center p-3 rounded-4 text-decoration-none"
+                >
+                  <div
+                    class="contact-icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                  >
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <div class="contact-details">
+                    <span
+                      class="d-block text-uppercase text-white-50 monospace extra-small"
+                      >Github</span
+                    >
+                    <span class="d-block text-white fw-bold">aaronnn2k</span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col">
+                <a
+                  href="https://www.facebook.com/rnjmsgbrl/"
+                  class="contact-card d-flex align-items-center p-3 rounded-4 text-decoration-none"
+                >
+                  <div
+                    class="contact-icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                  >
+                    <ion-icon name="logo-facebook"></ion-icon>
+                  </div>
+                  <div class="contact-details">
+                    <span
+                      class="d-block text-uppercase text-white-50 monospace extra-small"
+                      >Facebook</span
+                    >
+                    <span class="d-block text-white fw-bold"
+                      >Aaron Gabriel</span
+                    >
+                  </div>
+                </a>
+              </div>
+
+              <div class="col">
+                <a
+                  href="https://www.linkedin.com/in/aaron-gabriel-1575a9377/"
+                  target="_blank"
+                  class="contact-card d-flex align-items-center p-3 rounded-4 text-decoration-none"
+                >
+                  <div
+                    class="contact-icon-box rounded-3 d-flex align-items-center justify-content-center me-3"
+                  >
+                    <ion-icon name="logo-linkedin"></ion-icon>
+                  </div>
+                  <div class="contact-details">
+                    <span
+                      class="d-block text-uppercase text-white-50 monospace extra-small"
+                      >Linkedin</span
+                    >
+                    <span class="d-block text-white fw-bold"
+                      >aaron-gabriel</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="py-5 border-top border-secondary border-opacity-10">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-3 text-center text-md-start mb-4 mb-md-0">
+              <a
+                href="#"
+                class="nav-link text-custom fw-bold mb-0 p-0"
+                style="font-size: 16px"
+                >AG</a
+              >
+            </div>
+
+            <div class="col-12 col-md-6 order-3 order-md-2 text-center">
+              <p
+                class="foot text-secondary mb-0 monospace"
+                style="font-size: 14px; opacity: 0.8"
+              >
+                © 2026 Aaron Gabriel. All rights reserved.
+              </p>
+            </div>
+
+            <div
+              class="col-12 col-md-3 order-2 order-md-3 text-center text-md-end mb-4 mb-md-0"
+            >
+              <ul
+                class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 gap-md-4 mb-0 text-uppercase"
+                style="letter-spacing: 0.1em; font-size: 14px"
+              >
+                <li>
+                  <a
+                    href="#home"
+                    class="text-secondary text-decoration-none hover-custom"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="text-secondary text-decoration-none hover-custom"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#contact"
+                    class="text-secondary text-decoration-none hover-custom"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <div class="modal-custom" id="techStackModal" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div
+          class="modal-content rounded-5 border-0 p-4"
+          style="background-color: #1e1e1e; color: #f0ede8"
+        >
+          <div class="modal-header border-0 pb-0 ps-2">
+            <div>
+              <p
+                class="text-uppercase small fw-bold mb-1"
+                style="color: #c8f04d"
+              >
+                Skills
+              </p>
+              <h2 class="modal-title h4 fw-bold">My Tech Stack</h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <div class="modal-body pt-5 ps-2">
+            <p class="text-muted small text-uppercase fw-bold mb-1 ls-1">
+              Frontend
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <div class="tech-badge">
+                <ion-icon name="logo-html5" class="html-color"></ion-icon> HTML
+              </div>
+              <div class="tech-badge">
+                <ion-icon name="logo-css3" class="css-color"></ion-icon> CSS
+              </div>
+              <div class="tech-badge">
+                <ion-icon name="logo-javascript" class="js-color"></ion-icon>
+                JavaScript
+              </div>
+              <div class="tech-badge">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="#7952b3"
+                  class="bi bi-bootstrap-fill me-1"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M6.375 7.125V4.658h1.78c.973 0 1.542.457 1.542 1.237 0 .746-.594 1.23-1.564 1.23H6.375zm0 3.762h1.898c1.184 0 1.81-.48 1.81-1.377 0-.885-.65-1.348-1.886-1.348H6.375v2.725z"
+                  />
+                  <path
+                    d="M4.002 0a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V4a4 4 0 0 0-4-4h-8zm1.06 12V3.545h3.399c1.587 0 2.502.79 2.502 1.934 0 .882-.51 1.51-1.348 1.822v.056c1.177.262 1.939 1.038 1.939 2.19 0 1.347-1.012 2.452-2.827 2.452H5.062z"
+                  />
+                </svg>
+                Bootstrap
+              </div>
+            </div>
+
+            <p class="text-muted small text-uppercase fw-bold mb-1 ls-1">
+              Backend
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <div class="tech-badge">
+                <ion-icon name="logo-python" class="python-color"></ion-icon>
+                Python
+              </div>
+              <div class="tech-badge">
+                <ion-icon
+                  name="code-working-outline"
+                  class="csharp-color"
+                ></ion-icon>
+                C#
+              </div>
+            </div>
+
+            <p class="text-muted small text-uppercase fw-bold mb-1 ls-1">
+              Database
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <div class="tech-badge">
+                <ion-icon name="server-outline" class="mysql-color"></ion-icon>
+                SQL Server
+              </div>
+            </div>
+
+            <p class="text-muted small text-uppercase fw-bold mb-1 ls-1">
+              Tools
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <div class="tech-badge">
+                <ion-icon
+                  name="git-branch-outline"
+                  class="git-color"
+                ></ion-icon>
+                Git
+              </div>
+              <div class="tech-badge">
+                <ion-icon name="logo-github" class="white-color"></ion-icon>
+                GitHub
+              </div>
+              <div class="tech-badge">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="me-1 align-middle"
+                >
+                  <path
+                    d="M23.633 3.633l-10.45 9.014-4.81-3.66L3.333 11.23v9.54l5.04 2.247 4.81-3.66 10.45 9.01L28.667 26.1V5.9l-5.034-2.267z"
+                    fill="#007ACC"
+                  />
+                  <path
+                    d="M23.633 3.633l-10.45 9.014v6.706l10.45 9.014V3.633z"
+                    fill="#1F9CF0"
+                  />
+                  <path
+                    d="M23.633 3.633L3.333 11.23l5.04 2.247 15.26-9.844z"
+                    fill="#0065A9"
+                  />
+                  <path
+                    d="M23.633 28.367l5.034-2.267V5.9l-5.034-2.267v24.534z"
+                    fill="#007ACC"
+                  />
+                </svg>
+                VS Code
+              </div>
+            </div>
+
+            <p class="text-muted small text-uppercase fw-bold mb-1 ls-1">
+              Design
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <div class="tech-badge">
+                <ion-icon name="logo-figma" class="figma-color"></ion-icon>
+                Figma
+              </div>
+              <div class="tech-badge">
+                <ion-icon
+                  name="color-palette-outline"
+                  class="canva-color"
+                ></ion-icon>
+                Canva
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
